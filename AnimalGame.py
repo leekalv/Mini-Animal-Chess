@@ -1,5 +1,5 @@
 # Author: Kalvin Lee
-# Github username: learningtocode270
+# Github username: leekalv
 # Date: 11/28/25
 # Description: Welcome to the animal game! This program is a game where players try to capture the opponent's
 # cuttlefish piece.
